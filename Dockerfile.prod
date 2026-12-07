@@ -1,5 +1,5 @@
 # Compile all supported rsync versions side by side (see Job::RSYNC_VERSIONS)
-FROM alpine:3.24 AS rsync
+FROM alpine:3.25 AS rsync
 
 ARG RSYNC_VERSIONS="3.5.1 3.5.0 3.4.4 3.4.3 3.4.2 3.4.1 3.4.0"
 
